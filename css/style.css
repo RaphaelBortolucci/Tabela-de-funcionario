@@ -1,0 +1,12 @@
+    /* Estilos adicionais */
+    body { background: #f8f9fa; }
+    .card { box-shadow: 0 6px 18px rgba(0,0,0,0.06); }
+    .table thead th { vertical-align: middle; }
+    .phone { font-family: monospace; }
+
+    @media (max-width: 540px) {
+      .hide-xs { display: none !important; }
+      .small-date { font-size: 0.85rem; }
+    }
+
+    .recent { background: linear-gradient(90deg, rgba(255,255,200,0.5), transparent); }
